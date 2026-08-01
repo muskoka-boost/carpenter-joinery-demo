@@ -1,0 +1,8 @@
+{
+  "name": "Northline Joinery Concept",
+  "short_name": "Northline",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#171812",
+  "theme_color": "#171812"
+}
