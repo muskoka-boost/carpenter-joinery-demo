@@ -4,7 +4,7 @@ A fictional premium carpenter website concept built with Vite, GSAP, and the MDB
 
 ## Live site
 
-[View the GitHub Pages site](https://muskokadigitalboost.github.io/carpenter-joinery-demo/)
+[View the GitHub Pages site](https://muskoka-boost.github.io/carpenter-joinery-demo/)
 
 ## Local development
 
